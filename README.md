@@ -22,8 +22,8 @@ This project is a simple API service that helps users find products available in
 ### Installation
 1. Clone this repository:
    ```sh
-   git clone <your-repo-url>
-   cd <project-folder>
+   git clone https://github.com/shakayet/Finding-products.git
+   cd Finding-products
    ```
 2. Install dependencies:
    ```sh
